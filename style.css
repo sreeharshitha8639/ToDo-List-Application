@@ -1,0 +1,16 @@
+body {
+    padding: 20px;
+    background-color: rgb(120, 181, 181);
+}
+.title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #343a40; 
+}
+.form-container {
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+#ref table {
+    margin-top: 20px;
+}
